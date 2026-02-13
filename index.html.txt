@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Lipka | Producción de Eventos Gastronómicos</title>
+
+    <style>
+        /* RESET BÁSICO */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(0,0,0,0.6);
+            padding: 40px;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f39c12;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #e67e22;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-light {
+            background: white;
+        }
+
+        .section-dark {
+            background: #222;
+            color: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .section-dark .card {
+            background: #333;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        @media(max-width: 768px){
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                margin-top: 10px;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h2>Alexander Lipka</h2>
+            <ul>
+                <li><a href="#sobre">Sobre mí</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Producción de Eventos Gastronómicos</h1>
+        <p>Diseño, coordinación y ejecución de experiencias que conectan cultura, gastronomía y espacio público.</p>
+        <a href="#contacto" class="btn">Trabajemos juntos</a>
+    </div>
+</section>
+
+<section id="sobre" class="section-light">
+    <div class="container">
+        <h2>Sobre mi trabajo</h2>
+        <p>
+            Desarrollo eventos gastronómicos integrales: desde la idea conceptual hasta la ejecución en territorio.
+            Trabajo con equipos multidisciplinarios, proveedores técnicos y marcas para crear experiencias
+            memorables que combinan logística, creatividad y gestión estratégica.
+        </p>
+    </div>
+</section>
+
+<section id="servicios" class="section-dark">
+    <div class="container">
+        <h2>Servicios</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Producción Integral</h3>
+                <p>Planificación completa del evento: estructura, montaje, cronograma y coordinación general.</p>
+            </div>
+            <div class="card">
+                <h3>Curaduría Gastronómica</h3>
+                <p>Selección de propuestas gastronómicas alineadas al concepto del evento.</p>
+            </div>
+            <div class="card">
+                <h3>Activaciones de Marca</h3>
+                <p>Desarrollo de experiencias para posicionamiento y visibilidad en vía pública.</p>
+            </div>
+            <div class="card">
+                <h3>Gestión Operativa</h3>
+                <p>Coordinación de equipos, proveedores, permisos y seguridad.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="proyectos" class="section-light">
+    <div class="container">
+        <h2>Proyectos Destacados</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Festival Urbano</h3>
+                <p>Evento gastronómico masivo en espacio público con múltiples sectores temáticos.</p>
+            </div>
+            <div class="card">
+                <h3>Ciclo Cultural y Mercado</h3>
+                <p>Integración de música, gastronomía y comercio local en formato de experiencia semanal.</p>
+            </div>
+            <div class="card">
+                <h3>Noches Temáticas</h3>
+                <p>Activaciones nocturnas con extensión horaria y propuesta gastronómica especial.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="section-dark">
+    <div class="container">
+        <h2>Contacto</h2>
+        <p>¿Tenés un proyecto en mente? Conversemos.</p>
+        <a href="mailto:alexander@email.com" class="btn">Enviar Email</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Alexander Lipka - Producción de Eventos</p>
+</footer>
+
+</body>
+</html>
